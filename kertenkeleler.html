@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Renkleri, hızları ve uyum yetenekleriyle dikkat çekerler.">
+<title>Kertenkeleler | Reptopia</title>
+<style>
+:root {
+    --ink:#20352d;
+    --muted:#66766d;
+    --paper:#f6f5ef;
+    --green:#315b48;
+    --lime:#dce8c8;
+    --line:#e2e4d9;
+    --white:#fff}
+* {
+    box-sizing:border-box}
+html {
+    scroll-behavior:smooth}
+body {
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:Arial,Helvetica,sans-serif;
+    line-height:1.65}
+a {
+    color:inherit;
+    text-decoration:none}
+.wrap {
+    width:min(1120px,90%);
+    margin:auto}
+header {
+    background:rgba(246,245,239,.96);
+    border-bottom:1px solid var(--line);
+    position:sticky;
+    top:0;
+    z-index:5}
+.nav {
+    min-height:76px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:24px}
+.brand {
+    font-size:25px;
+    font-weight:800;
+    letter-spacing:-1px;
+    color:var(--green)}
+.brand span {
+    color:#9aa86d}
+nav {
+    display:flex;
+    gap:22px;
+    flex-wrap:wrap}
+nav a {
+    font-size:13px;
+    color:var(--muted);
+    font-weight:700;
+    padding:8px 0;
+    border-bottom:2px solid transparent}
+nav a:hover,nav a.active {
+    color:var(--green);
+    border-color:#91a66f}
+.hero {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:54px;
+    align-items:center;
+    padding:72px 0 64px}
+.hero-copy {
+    padding:10px 0}
+.eyebrow {
+    font-size:11px;
+    letter-spacing:2.2px;
+    font-weight:800;
+    color:#83945f}
+.hero h1,.page-hero h1 {
+    font-size:clamp(42px,6vw,68px);
+    line-height:1.04;
+    letter-spacing:-2.5px;
+    margin:17px 0 22px}
+.hero h1 em {
+    font-family:Georgia,serif;
+    font-weight:400;
+    color:var(--green)}
+.hero p,.page-hero p {
+    font-size:17px;
+    color:var(--muted);
+    max-width:480px}
+.button {
+    display:inline-flex;
+    gap:28px;
+    align-items:center;
+    background:var(--green);
+    color:white;
+    padding:13px 19px;
+    border-radius:3px;
+    margin-top:17px;
+    font-size:13px;
+    font-weight:700}
+.button span {
+    font-size:18px}
+.hero-image {
+    height:430px;
+    border-radius:5px;
+    overflow:hidden}
+.hero-image img,.page-hero img,.feature img {
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block}
+.section {
+    padding:58px 0}
+.section-heading {
+    text-align:center;
+    margin-bottom:32px}
+.section-heading h2,.section h2,.feature h2,.content h2 {
+    font-size:32px;
+    letter-spacing:-1px;
+    margin:8px 0}
+.section-heading p {
+    color:var(--muted);
+    margin:0}
+.fact-grid {
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:13px}
+.fact {
+    background:white;
+    padding:22px 18px;
+    border:1px solid var(--line);
+    min-height:190px}
+.fact b {
+    color:#9aaa75;
+    font-size:12px}
+.fact h3,.mini-grid h3 {
+    font-size:16px;
+    margin:13px 0 7px}
+.fact p,.mini-grid p,.feature p,.content p {
+    font-size:14px;
+    color:var(--muted);
+    margin:0}
+.feature {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:48px;
+    align-items:center;
+    padding:30px 0 85px}
+.feature img {
+    height:310px;
+    border-radius:4px}
+.feature p {
+    max-width:470px;
+    margin:12px 0 20px}
+.text-link {
+    font-size:13px;
+    font-weight:800;
+    color:var(--green)}
+.page-hero {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:55px;
+    align-items:center;
+    padding:65px 0 45px}
+.page-hero img {
+    height:360px;
+    border-radius:4px}
+.content {
+    padding:25px 0 50px}
+.two-col {
+    display:grid;
+    grid-template-columns:1.5fr .8fr;
+    gap:70px;
+    align-items:start}
+.content p {
+    font-size:15px;
+    margin:12px 0}
+.note {
+    background:var(--lime);
+    padding:26px;
+    border-left:3px solid #8ea16a}
+.note b {
+    font-size:11px;
+    letter-spacing:1.8px;
+    color:var(--green)}
+.note p {
+    color:var(--ink);
+    font-family:Georgia,serif;
+    font-size:19px;
+    margin:10px 0 0}
+.mini-grid {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+    margin-top:24px}
+.mini-grid>div {
+    border-top:1px solid #cfd5c6;
+    padding-top:14px}
+footer {
+    border-top:1px solid var(--line);
+    padding:25px 0;
+    color:var(--muted);
+    font-size:12px}
+.footer-inner {
+    display:flex;
+    justify-content:space-between;
+    gap:15px;
+    flex-wrap:wrap}
+@media(max-width:800px) {
+    .nav {
+    align-items:flex-start;
+    padding:18px 0;
+    flex-direction:column}
+nav {
+    gap:10px 17px}
+.hero,.page-hero,.feature,.two-col {
+    grid-template-columns:1fr;
+    gap:25px}
+.hero {
+    padding-top:40px}
+.hero-image {
+    height:300px}
+.page-hero img {
+    height:290px}
+.fact-grid {
+    grid-template-columns:repeat(2,1fr)}
+.feature {
+    padding-bottom:50px}
+.mini-grid {
+    grid-template-columns:1fr}
+.hero h1,.page-hero h1 {
+    font-size:46px}
+}
+@media(max-width:420px) {
+    .fact-grid {
+    grid-template-columns:1fr}
+nav a {
+    font-size:12px}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap nav"><a class="brand" href="index.html">rep<span>to</span>pia.</a><nav><a href="index.html" class="">Ana Sayfa</a><a href="yilanlar.html" class="">Yılanlar</a><a href="kaplumbagalar.html" class="">Kaplumbağalar</a><a href="kertenkeleler.html" class="active">Kertenkeleler</a><a href="timsahlar.html" class="">Timsahlar</a><a href="tuataralar.html" class="">Tuataralar</a>
+</nav>
+</div>
+</header>
+<main class="wrap">
+
+
+<section class="page-hero"><div><span class="eyebrow">03 / SÜRÜNGEN ÇEŞİTLERİ</span><h1>Kertenkeleler</h1><p>Minik geko türlerinden iri varanlara kadar çok farklı boyutlarda kertenkeleler bulunur.</p>
+</div><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Lizard%20photo.jpg" alt="Kertenkele">
+</section>
+<section class="content two-col"><div><h2>Uyum ustaları</h2><p>Kertenkeleler, sürüngenlerin en çeşitli gruplarından biridir. Çoğunun dört bacağı vardır; ancak bacaksız kertenkele türleri de bulunur. Böcekler, küçük omurgalılar ve bitkilerle beslenen türleri vardır.</p><p>Bazı türler tehlike anında kuyruklarını bırakabilir. Bu özellik avcının dikkatini dağıtır; kuyruk zamanla yeniden büyüyebilir.</p>
+</div><aside class="note"><b>HAP BİLGİ</b><p>Bukalemunlar gözlerini birbirinden bağımsız yönlere çevirebilir.</p></aside>
+</section>
+<section class="section"><h2>İlginç uyum özellikleri</h2><div class="mini-grid"><div><h3>Renk değiştirme</h3><p>Bazı türler iletişim, sıcaklık ve kamuflaj için renk değiştirebilir.</p>
+</div><div><h3>Tırmanma</h3><p>Gekoların ayaklarındaki mikroskobik yapılar yüzeylere tutunmalarını sağlar.</p>
+</div><div><h3>Kuyruk savunması</h3><p>Bazı kertenkeleler kuyruklarını bırakarak kaçış fırsatı kazanır.</p>
+</div>
+</div>
+</section>
+
+
+</main>
+<footer>
+<div class="wrap footer-inner"><span>© 2026 Reptopia · Sürüngenlerin Dünyası</span><span>Doğayı tanı, yaşamı koru.</span>
+</div>
+</footer>
+</body></html>
